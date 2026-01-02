@@ -1,0 +1,15 @@
+# URL ?ng d?ng
+login.url=
+dashboard.url=
+# thông tin ??ng nh?p
+valid.username=
+valid.password=
+
+invalid.username=
+invalid.password=
+# C?u hình
+browswer=
+implicit.wait=
+# C?u hình extend report
+report.path=
+report.name=
